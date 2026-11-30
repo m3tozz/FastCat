@@ -63,7 +63,10 @@ bash ./fastcat.sh --backup
 <p align="center"><img src="https://github.com/user-attachments/assets/aa96371a-8c47-4ce8-9c89-2e482e726bf0">
 <a href="https://discord.com/invite/sQwYCZer95"><img src="https://img.shields.io/badge/Join The Community Discord Server-black?&logo=discord" hspace="10"  align="center" /></a>
 <a href="https://matrix.to/#/#neocat-channels:matrix.org"><img src="https://img.shields.io/badge/Join The Community Matrix Server-black?&logo=matrix" hspace="10"  align="center" /></a></p>
- 
+
+---
+<p align="center"><a href="https://www.pling.com/p/2030201/" target="_blank"><img src="https://store.kde.org/images/system/ocsstore-download-button.png" width="44%"></a></p> 
+
 ---
 ## Support | Bağış Yap
 
