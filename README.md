@@ -65,9 +65,6 @@ bash ./fastcat.sh --backup
 <a href="https://matrix.to/#/#neocat-channels:matrix.org"><img src="https://img.shields.io/badge/Join The Community Matrix Server-black?&logo=matrix" hspace="10"  align="center" /></a></p>
 
 ---
-<p align="center"><a href="https://www.pling.com/p/2030201/" target="_blank"><img src="https://store.kde.org/images/system/ocsstore-download-button.png" width="44%"></a></p> 
-
----
 ## Support | Bağış Yap
 
 [![Donate to HAYTAP](https://img.shields.io/badge/🐾_Donate-HAYTAP❤️-red?style=for-the-badge)](https://fonzip.com/haytap/bagis)
