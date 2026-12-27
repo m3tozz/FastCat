@@ -1,0 +1,70 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "a2_flowers.png",
+        "type": "kitty-direct",
+        "width": 28,
+        "height": 16
+    },
+    "display": {
+        "separator": "  "
+    },
+    "modules": [    
+        "break", 
+        {
+            "type": "os",
+            "key": "   OS", // Just get your distro's logo off nerdfonts.com
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "kernel",
+            "key": "   Kernel",
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "packages",
+            "key": "󰏖   Pkgs",
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "uptime",
+            "key": "󰅐   Uptime",
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "wm",
+            "key": "   WM",
+            "keyColor": "#e8c4c4"
+        },
+                {
+            "type": "shell",
+            "key": "   Shell",
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "terminal",
+            "key": "󰸉   Terminal",
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "cpu",
+            "key": "󰻠   CPU",
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "gpu",
+            "key": "󰍛   GPU",
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "memory",
+            "key": "   RAM",
+            "keyColor": "#e8c4c4"
+        },
+        {
+            "type": "disk",
+            "key": "   Disk",
+            "keyColor": "#e8c4c4"
+        }
+    ]
+}
