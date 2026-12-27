@@ -201,16 +201,16 @@ echo -e '\033[0;36m
 \033[0;34m| |_ __ _ ___| |_| /  \/ __ _| |_ 
 \033[0;35m|  _/ _` / __| __| |    / _` | __|\033[0;31mLarge-Themes
 \033[0;36m| || (_| \__ \ |_| \__/\ (_| | |_ 
-\033[0;31m\_| \__,_|___/\__|\____/\__,_|\__|                 
-\e[1;34m[01]\e[0;32mAnime-Boy \e[1;35m[02]\e[0;32mDeath \e[1;31m[03]\e[0;32mPentagram \033[1;33m[04]\e[0;32mScorpion
-\033[1;33m[05]\e[0;32mAnime-Girl \e[1;36m[06]\e[0;32mSaturn \e[1;35m[07]\e[0;32mSuse-Icons \033[0;36m[08]\e[0;32mCat
-\e[1;35m[09]\e[0;32mJurassic \033[1;33m[10]\e[0;32mBatMan \e[1;34m[11]\e[0;32mGroups \e[1;31m[12]\e[0;32mRose
-\e[0;36m[13]\e[0;32mFedora \e[1;34m[14]\e[0;32mArch \e[1;35m[15]\e[0;32mHyprland \e[1;34m[16]\e[0;32mSimpsons
-\033[1;33m[17]\e[0;32mOrigami \e[1;35m[18]\e[0;32mHome \033[1;33m[19]\e[0;32mDeadPool \033[0;36m[20]\e[0;32mSuperman
-\e[1;34m[21]\e[0;32mSpider-Man \e[0;36m[22]\e[0;32mTriangle \033[1;33m[23]\e[0;32mStars \e[1;35m[24]\e[0;32mYandere-Girl
-\e[1;34m[25]\e[0;32mTheLead \e[1;35m[26]\e[0;32mShirazTux \e[1;31m[27]\e[0;32mKaviani-Derafsh \e[1;35m[28]\e[0;32mArthur-Morgan-hat
-\e[1;31m[29]\e[0;32mMetoCat \e[1;33m[30]\e[0;32mShiraz-Linux \e[1;35m[31]\e[0;32mBulla-Cachy
-\033[1;33m[32]\e[0;32mZenith-Hum \033[0;36m[33]\e[0;32mAnchor \033[1;37m[34]\e[0;32mCasual \033[1;33m[35]\e[0;32mLuffy
+\033[0;31m\_| \__,_|___/\__|\____/\__,_|\__|\n                 
+\e[1;34m[01] \e[0;32mAnime-Boy \e[1;35m[02] \e[0;32mDeath \e[1;31m[03] \e[0;32mPentagram \033[1;33m[04] \e[0;32mScorpion
+\033[1;33m[05] \e[0;32mAnime-Girl \e[1;36m[06] \e[0;32mSaturn \e[1;35m[07] \e[0;32mSuse-Icons \033[0;36m[08] \e[0;32mCat
+\e[1;35m[09] \e[0;32mJurassic \033[1;33m[10] \e[0;32mBatMan \e[1;34m[11]\e[0;32mGroups \e[1;31m[12] \e[0;32mRose
+\e[0;36m[13] \e[0;32mFedora \e[1;34m[14] \e[0;32mArch \e[1;35m[15] \e[0;32mHyprland \e[1;34m[16] \e[0;32mSimpsons
+\033[1;33m[17] \e[0;32mOrigami \e[1;35m[18] \e[0;32mHome \033[1;33m[19] \e[0;32mDeadPool \033[0;36m[20] \e[0;32mSuperman
+\e[1;34m[21] \e[0;32mSpider-Man \e[0;36m[22] \e[0;32mTriangle \033[1;33m[23] \e[0;32mStars \e[1;35m[24] \e[0;32mYandere-Girl
+\e[1;34m[25] \e[0;32mTheLead \e[1;35m[26] \e[0;32mShirazTux \e[1;31m[27] \e[0;32mKaviani-Derafsh \e[1;35m[28] \e[0;32mArthur-Morgan-hat
+\e[1;31m[29] \e[0;32mMetoCat \e[1;33m[30] \e[0;32mShiraz-Linux \e[1;35m[31] \e[0;32mBulla-Cachy
+\033[1;33m[32] \e[0;32mZenith-Hum \033[0;36m[33] \e[0;32mAnchor \033[1;37m[34] \e[0;32mCasual \033[1;33m[35] \e[0;32mLuffy
 \033[1;31m[P]Preview [R]Random [x]Exit [00]Menu [D]Default-Theme
 '
 echo -ne "\e[1;33mm3tozz\e[0;31m@\033[1;34mfastcat\n\e[0;31m↳\e[1;36m " ; read islem

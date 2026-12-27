@@ -107,13 +107,13 @@ banner() {
 \033[0;34m| |_ __ _ ___| |_| /  \/ __ _| |_ 
 \033[0;35m|  _/ _` / __| __| |    / _` | __|\033[0;31mVisuals-Themes
 \033[0;36m| || (_| \__ \ |_| \__/\ (_| | |_ 
-\033[0;31m\_| \__,_|___/\__|\____/\__,_|\__|     
-\e[1;34m[01]\e[0;32mDragonball \e[1;35m[02]\e[0;32mOne-Piece \e[1;31m[03]\e[0;32mXenia
-\e[1;37m[04]\e[0;32mCreepy-Pumpkin \e[1;33m[05]\e[0;32mCat_Scratch \e[1;35m[06]\e[0;32mGruvbox
-\e[1;35m[07]\e[0;32mDragon \e[1;31m[08]\e[0;32mPhoenix \e[38;2;123;143;204m[09]\e[0;32mRei_Ayanami
-\e[1;34m[10]\e[0;32mAgk_Clan \e[1;35m[11]\e[0;32mAisaka \e[1;31m[12]\e[0;32mGeass
-\e[1;37m[13]\e[0;32mHyprland \e[1;33m[14]\e[0;32mLoli \e[1;35m[15]\e[0;32mPochita \e[1;34m[16]\e[0;32mRyuzaki
-\e[1;34m[17]\e[0;32mfluid_nature
+\033[0;31m\_| \__,_|___/\__|\____/\__,_|\__| \n    
+\e[1;34m[01] \e[0;32mDragonball \e[1;35m[02] \e[0;32mOne-Piece \e[1;31m[03] \e[0;32mXenia
+\e[1;37m[04] \e[0;32mCreepy-Pumpkin \e[1;33m[05] \e[0;32mCat_Scratch \e[1;35m[06] \e[0;32mGruvbox
+\e[1;35m[07] \e[0;32mDragon \e[1;31m[08] \e[0;32mPhoenix \e[38;2;123;143;204m[09] \e[0;32mRei_Ayanami
+\e[1;34m[10] \e[0;32mAgk_Clan \e[1;35m[11] \e[0;32mAisaka \e[1;31m[12]\e[0;32mGeass
+\e[1;37m[13] \e[0;32mHyprland \e[1;33m[14] \e[0;32mLoli \e[1;35m[15] \e[0;32mPochita \e[1;34m[16] \e[0;32mRyuzaki
+\e[1;34m[17] \e[0;32mfluid_nature \e\e[38;2;163;164;146m[18] \e[0;32mA2\e
 \e[3m\e[92mThese themes require an image-supporting terminal emulator.\e[0m
 \033[1;31m[P]Preview [x]Exit  [00]Menu  [D]Default-Theme
 '
@@ -209,6 +209,11 @@ while true; do
         17|17)
             prompt_logo_protocol
             apply_visual_theme "fluid_nature"
+            break
+            ;;
+        18|18)
+            prompt_logo_protocol
+            apply_visual_theme "a2"
             break
             ;;
         00)
